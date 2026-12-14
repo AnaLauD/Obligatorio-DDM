@@ -1,0 +1,25 @@
+.swagger-ui .topbar {
+    background-color: #173f35;
+}
+
+.swagger-ui .topbar-wrapper .link {
+    align-items: center;
+    color: #f4ead7;
+    display: flex;
+    font-size: 0;
+    min-height: 48px;
+}
+
+.swagger-ui .topbar-wrapper .link::before {
+    background: url("/brand.svg") no-repeat center / contain;
+    content: "";
+    height: 40px;
+    margin-right: 12px;
+    width: 40px;
+}
+
+.swagger-ui .topbar-wrapper .link::after {
+    content: "Montevideo a la Carta";
+    font-size: 18px;
+    font-weight: 600;
+}

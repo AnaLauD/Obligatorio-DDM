@@ -1,0 +1,15 @@
+export const colors = {
+  forest: '#173F35',
+  forestLight: '#24584A',
+  sage: '#E7EFE9',
+  gold: '#D6A454',
+  goldLight: '#EACB91',
+  cream: '#F4EAD7',
+  paper: '#FBF8F1',
+  white: '#FFFFFF',
+  ink: '#1D302B',
+  muted: '#66746E',
+  border: '#E8E1D4',
+  danger: '#A33B32',
+  success: '#26734D',
+};

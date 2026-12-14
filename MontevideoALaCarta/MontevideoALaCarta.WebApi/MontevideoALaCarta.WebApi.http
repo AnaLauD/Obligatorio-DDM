@@ -1,0 +1,35 @@
+@baseUrl = http://localhost:5167
+@token = reemplazar-por-un-jwt
+
+### Estado de la API
+GET {{baseUrl}}/health
+
+### Restaurantes activos en Montevideo
+GET {{baseUrl}}/api/Restaurantes
+
+### Carta del restaurante de prueba
+GET {{baseUrl}}/api/restaurantes/1/menu
+
+### Iniciar sesión como cliente (copiar el token de la respuesta en @token)
+POST {{baseUrl}}/api/Auth/login
+Content-Type: application/json
+
+{
+  "email": "mateo.silva@cliente.com",
+  "password": "Cliente123!"
+}
+
+### Crear pedido para retirar
+POST {{baseUrl}}/api/Pedidos
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "clienteId": 2,
+  "restauranteId": 1,
+  "mesaId": null,
+  "productos": [
+    { "productoMenuId": 1, "cantidad": 2 },
+    { "productoMenuId": 3, "cantidad": 1 }
+  ]
+}
