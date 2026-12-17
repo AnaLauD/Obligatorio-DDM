@@ -4,7 +4,7 @@
 
 API REST académica para descubrir y administrar restaurantes de Montevideo, sus mesas, cartas, reservas y pedidos. Los restaurantes y productos de ejemplo son ficticios.
 
-- **Carrera:** Analista Programador — Tecnológico CTC Salto
+- **Carrera:** Analista Programador — Tecnológico CTC 
 - **Asignatura:** Diseño y Desarrollo de Aplicaciones — Obligatorio 2026
 - **Integrantes:** completar con los integrantes del equipo
 - **Tecnología:** C# / .NET 8, ASP.NET Core Web API, Entity Framework Core y SQL Server
